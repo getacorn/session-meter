@@ -3,8 +3,8 @@
 A loaded acorn plugin that shows what a task's agent sessions are doing, on any harness: running and
 finished tool calls, how full the context is, and the subagents each session started. It also cycles a
 session's reasoning effort. It's the consumer for the [activity
-feed](https://github.com/jamesmacfie/acorn/blob/main/docs/managed-agents/session-events.md#activity) and [session
-control](https://github.com/jamesmacfie/acorn/blob/main/docs/managed-agents/session-control.md).
+feed](https://github.com/getacorn/acorn/blob/main/docs/managed-agents/session-events.md#activity) and [session
+control](https://github.com/getacorn/acorn/blob/main/docs/managed-agents/session-control.md).
 
 ## What it does
 
