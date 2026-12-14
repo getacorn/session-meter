@@ -1,8 +1,8 @@
 # Session meter
 
-A loaded acorn plugin that shows what a task's agent sessions are doing, on any harness: running and
+An Acorn plugin that shows what a task's agent sessions are doing, on any harness: running and
 finished tool calls, how full the context is, and the subagents each session started. It also cycles a
-session's reasoning effort. It's the consumer for the [activity
+session's reasoning effort. It's built on Acorn's [activity
 feed](https://github.com/getacorn/acorn/blob/main/docs/managed-agents/session-events.md#activity) and [session
 control](https://github.com/getacorn/acorn/blob/main/docs/managed-agents/session-control.md).
 
